@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>AgroSkin Care | Agrinho 2026</title>
+    <!-- Arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts para um toque moderno e rústico -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome (ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho com navegação -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Agro<span class="highlight">Skin</span> Care</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Início</a>
+                <a href="#conceito" class="nav-link">Conceito</a>
+                <a href="#jogo" class="nav-link">Jogo Educativo</a>
+                <a href="#sustentabilidade" class="nav-link">Sustentabilidade</a>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">Agro Forte, <br> <span class="gradient-text">Pele Sustentável</span></h1><br>
+                <h3 class="hero-title">Nara leticia <br> <span class="gradient-text">1°b - paulo freire </span></h3>
+                <p class="hero-desc">Cuidar da terra e de quem cultiva é o futuro. O Agroboy que se cuida, produz com mais saúde e respeito pelo agro sustentável. Descubra a rotina de skincare com ingredientes naturais do campo!</p>
+                <div class="hero-buttons">
+                    <a href="#jogo" class="btn btn-primary"><i class="fas fa-gamepad"></i> Jogar agora</a>
+                    <a href="#conceito" class="btn btn-outline"><i class="fas fa-seedling"></i> Saber mais</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-tractor"></i>
+                    <i class="fas fa-spa"></i>
+                    <i class="fas fa-sun"></i>
+                </div>
+                <img src="https://placehold.co/500x500/2d5a27/FFFFFF?text=🌿+AgroBoy+Skincare" alt="Agroboy Skincare" class="hero-img-placeholder">
+            </div>
+        </div>
+    </section>
+
+    <!-- Conceito / Benefícios -->
+    <section id="conceito" class="conceito">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Cuidado + Campo</span>
+                <h2>Skincare do Agro: tradição que renova</h2>
+                <p>Unindo proteção solar natural, ingredientes da biodiversidade brasileira e consciência ecológica.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-tint"></i></div>
+                    <h3>Hidratação Profunda</h3>
+                    <p>Óleo de babaçu e aloe vera diretamente da nossa terra para pele resistente à poeira e sol.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Protetor Natural</h3>
+                    <p>Filtros físicos com extratos de plantas nativas, protegendo o agroboy durante a lida diária.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-recycle"></i></div>
+                    <h3>Embalagem Retornável</h3>
+                    <p>Compromisso com o futuro sustentável: zero plástico, reaproveitamento de vidro e alumínio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Jogo Interativo (Skin Care Educativo) -->
+    <section id="jogo" class="game-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge game-badge"><i class="fas fa-star-of-life"></i> Jogo Educativo</span>
+                <h2>Rotina do AgroBoy Sustentável</h2>
+                <p>Monte a sequência correta de cuidados diários e aprenda práticas ecológicas. Arraste os itens para a ordem certa!</p>
+            </div>
+            <div class="game-container">
+                <div class="game-panel">
+                    <div class="game-status">
+                        <div class="score-box"><i class="fas fa-trophy"></i> Pontos: <span id="scoreValue">0</span></div>
+                        <div class="message-box" id="gameMessage">🐄 Clique nos itens na ordem ideal: 1️⃣ Limpeza → 2️⃣ Proteção → 3️⃣ Hidratação → 4️⃣ Sustentabilidade</div>
+                    </div>
+                    <div class="drag-area" id="dragArea">
+                        <!-- Itens arrastáveis (Drag & Drop) -->
+                        <div class="drag-item" data-id="clean" data-correct-order="1">
+                            <i class="fas fa-soap"></i>
+                            <span>Limpeza com Óleo de Copaíba</span>
+                            <small>(Remove impurezas da terra)</small>
+                        </div>
+                        <div class="drag-item" data-id="protect" data-correct-order="2">
+                            <i class="fas fa-sun"></i>
+                            <span>Protetor Solar AgroFPS50</span>
+                            <small>(Filtro mineral biodegradável)</small>
+                        </div>
+                        <div class="drag-item" data-id="hydrate" data-correct-order="3">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <span>Hidratação com Aloe Vera e Babaçu</span>
+                            <small>(Umidade pós-sol)</small>
+                        </div>
+                        <div class="drag-item" data-id="sustain" data-correct-order="4">
+                            <i class="fas fa-seedling"></i>
+                            <span>Embalagem Retornável + Compostagem</span>
+                            <small>(Ação sustentável pós-cuidado)</small>
+                        </div>
+                    </div>
+                    <div class="drop-zone-area">
+                        <h4><i class="fas fa-arrow-down"></i> Sequência Correta (arraste para cá)</h4>
+                        <div class="drop-slots" id="dropSlots">
+                            <div class="drop-slot" data-slot="0"></div>
+                            <div class="drop-slot" data-slot="1"></div>
+                            <div class="drop-slot" data-slot="2"></div>
+                            <div class="drop-slot" data-slot="3"></div>
+                        </div>
+                        <div class="game-actions">
+                            <button id="resetGameBtn" class="btn-reset"><i class="fas fa-undo-alt"></i> Reiniciar Rotina</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Explicação educativa lúdica -->
+                <div class="game-feedback">
+                    <div class="fun-fact">
+                        <i class="fas fa-info-circle"></i>
+                        <span><strong>Sabia?</strong> O agro forte do futuro une produtividade e bem-estar. Cuidar da pele evita doenças e reduz uso de químicos agressivos. Práticas sustentáveis começam em cada pequeno gesto!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustentabilidade + Futuro -->
+    <section id="sustentabilidade" class="sustentabilidade">
+        <div class="container">
+            <div class="sustent-grid">
+                <div class="sustent-text">
+                    <span class="badge">🌱 futuro sustentável</span>
+                    <h2>Agro forte com responsabilidade ambiental</h2>
+                    <p>O projeto "AgroBoy Skincare" une inovação e conservação. Cada produto idealizado é pensado para não agredir o solo, usar embalagens retornáveis e fomentar a economia local com insumos da sociobiodiversidade.</p>
+                    <ul class="lista-verde">
+                        <li><i class="fas fa-check-circle"></i> Ingredientes orgânicos e de comércio justo</li>
+                        <li><i class="fas fa-check-circle"></i> Redução de resíduos na cadeia produtiva</li>
+                        <li><i class="fas fa-check-circle"></i> Educação ambiental por meio da gamificação</li>
+                    </ul>
+                </div>
+                <div class="sustent-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">-45%</div>
+                        <div class="stat-label">Impacto hídrico</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Embalagens retornáveis</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">+200</div>
+                        <div class="stat-label">Famílias parceiras</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i> AgroSkin Care
+                    <p>Agrinho 2026 - Do campo à pele com sustentabilidade</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Início</a>
+                    <a href="#conceito">Conceito</a>
+                    <a href="#jogo">Jogo</a>
+                </div>
+                <div class="footer-social">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                © 2026 Projeto Educativo - Agro Forte, Futuro Sustentável.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
